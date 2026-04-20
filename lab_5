@@ -1,0 +1,15 @@
+mkdir lab5-project && cd lab5-project
+git init
+echo "print('v1.0')" > main.py
+git add .
+git commit -m "Initial commit"
+
+cd .. && rm -rf lab5-project
+
+git clone path/to/lab5-project lab5-restored
+cd lab5-project
+echo "print('v1.1')" > main.py
+git add .
+git commit -m "Update main.py"
+git push origin main
+git add . && git commit -m "Change A" && git push
